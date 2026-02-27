@@ -1,0 +1,29 @@
+[2026-02-25 09:51:17] [train_centralized] [INFO] Device: cpu
+[2026-02-25 09:51:17] [train_centralized] [INFO] Config: {'learning_rate': 0.001, 'weight_decay': 0.0001, 'batch_size': 32, 'epochs': 50, 'optimizer': 'adam'}
+[2026-02-25 09:51:17] [train_centralized] [INFO] Loading and preprocessing German Credit Dataset...
+[2026-02-25 09:51:19] [train_centralized] [INFO] Generating partition statistics for visualization...
+[2026-02-25 09:52:06] [train_centralized] [INFO] Device: cpu
+[2026-02-25 09:52:06] [train_centralized] [INFO] Config: {'learning_rate': 0.001, 'weight_decay': 0.0001, 'batch_size': 32, 'epochs': 50, 'optimizer': 'adam'}
+[2026-02-25 09:52:06] [train_centralized] [INFO] Loading and preprocessing German Credit Dataset...
+[2026-02-25 09:52:06] [train_centralized] [INFO] Generating partition statistics for visualization...
+[2026-02-25 09:52:08] [train_centralized] [INFO] Starting training: 50 epochs, LR=0.001
+[2026-02-25 09:52:08] [train_centralized] [INFO] ------------------------------------------------------------
+[2026-02-25 09:52:09] [train_centralized] [INFO] Epoch   1/50 | Train Loss: 2.9968 | Val Loss: 1.3106 | Train Acc: 0.4650 | Val Acc: 0.4950
+[2026-02-25 09:52:09] [train_centralized] [INFO] Epoch   5/50 | Train Loss: 1.9878 | Val Loss: 0.9504 | Train Acc: 0.5825 | Val Acc: 0.7000
+[2026-02-25 09:52:10] [train_centralized] [INFO] Epoch  10/50 | Train Loss: 1.5987 | Val Loss: 0.8552 | Train Acc: 0.6400 | Val Acc: 0.7650
+[2026-02-25 09:52:11] [train_centralized] [INFO] Epoch  15/50 | Train Loss: 1.2548 | Val Loss: 0.7908 | Train Acc: 0.6963 | Val Acc: 0.7600
+[2026-02-25 09:52:11] [train_centralized] [INFO] Epoch  20/50 | Train Loss: 1.1360 | Val Loss: 0.7597 | Train Acc: 0.6887 | Val Acc: 0.7800
+[2026-02-25 09:52:12] [train_centralized] [INFO] Epoch  25/50 | Train Loss: 0.9853 | Val Loss: 0.7514 | Train Acc: 0.7125 | Val Acc: 0.7700
+[2026-02-25 09:52:12] [train_centralized] [INFO] Epoch  30/50 | Train Loss: 0.8953 | Val Loss: 0.7529 | Train Acc: 0.7288 | Val Acc: 0.7500
+[2026-02-25 09:52:13] [train_centralized] [INFO] Epoch  35/50 | Train Loss: 0.7942 | Val Loss: 0.7523 | Train Acc: 0.7425 | Val Acc: 0.7450
+[2026-02-25 09:52:14] [train_centralized] [INFO] Epoch  40/50 | Train Loss: 0.8195 | Val Loss: 0.7526 | Train Acc: 0.7500 | Val Acc: 0.7400
+[2026-02-25 09:52:14] [train_centralized] [INFO] Epoch  45/50 | Train Loss: 0.8258 | Val Loss: 0.7714 | Train Acc: 0.7400 | Val Acc: 0.7450
+[2026-02-25 09:52:15] [train_centralized] [INFO] Epoch  50/50 | Train Loss: 0.7524 | Val Loss: 0.7589 | Train Acc: 0.7525 | Val Acc: 0.7400
+[2026-02-25 09:52:15] [train_centralized] [INFO] 
+Centralized training complete in 6.34s
+[2026-02-25 09:52:19] [train_centralized] [INFO] Test Accuracy : 0.7850
+[2026-02-25 09:52:19] [train_centralized] [INFO] Test Precision: 0.6308
+[2026-02-25 09:52:19] [train_centralized] [INFO] Test Recall   : 0.6833
+[2026-02-25 09:52:19] [train_centralized] [INFO] Test F1       : 0.6560
+[2026-02-25 09:52:19] [train_centralized] [INFO] Test ROC-AUC  : 0.8154
+[2026-02-25 09:52:19] [train_centralized] [INFO] Model saved: C:\Users\Devam Shah\Downloads\federated credit risk\outputs\models\centralized_model.pth
